@@ -3,32 +3,63 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Xufeng He | Georgia Tech</title>
-  <meta name="description" content="Xufeng He is an M.S. Computer Science student at the Georgia Institute of Technology. Research interests include large language models, robot learning, and reliable machine learning.">
+  <title>Xufeng He | Research CV</title>
+  <meta name="description" content="Research CV of Xufeng He: world models, physics simulation, and robot learning.">
   <link rel="canonical" href="https://xufenghe.github.io/">
-  <meta property="og:title" content="Xufeng He | Georgia Tech">
-  <meta property="og:description" content="M.S. student in Computer Science at Georgia Tech. Large language models, robot learning, and reliable machine learning.">
+  <meta property="og:title" content="Xufeng He | Research CV">
+  <meta property="og:description" content="World models, physics simulation, and robot learning.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://xufenghe.github.io/">
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="preload" as="image" href="/georgia-tech-seal.png">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<main class="profile">
-<header class="identity"><div class="identity-copy"><p class="eyebrow">Personal academic homepage</p><h1>Xufeng He</h1><p class="position">M.S. student in Computer Science</p><p class="institution">Georgia Institute of Technology</p></div><a class="institution-mark" href="https://www.gatech.edu/"><img src="/georgia-tech-seal.png" alt="Georgia Institute of Technology seal" width="144" height="144"></a></header>
-<section class="about" aria-labelledby="about-heading"><h2 id="about-heading">About</h2><p>I am a graduate student in the Online Master of Science in Computer Science (OMSCS) program at the Georgia Institute of Technology. I began my studies in Spring 2026.</p></section>
-<section class="interests" aria-labelledby="interests-heading"><h2 id="interests-heading">Research interests</h2><ul><li><strong>Large language models.</strong> Evaluation and interpretability, with an emphasis on understanding model behavior.</li><li><strong>Robot learning.</strong> Vision-language-action models and world models for embodied AI.</li><li><strong>Reliable machine learning.</strong> Generalization and careful empirical evaluation of model capabilities and limitations.</li></ul></section>
-<section class="projects" aria-labelledby="publications-heading">
-  <h2 id="publications-heading">Selected publication</h2>
-  <article class="project">
-    <h3><a href="https://arxiv.org/abs/2611.15267">A Closer Look at Language Model Introspection: Probing Information and Reporting</a></h3>
-    <p>Dustin Rubin, Vincenzo Timmel, Xufeng He, Aritra Saha, JooMan Kim, and Vijay Madisetti</p>
-    <p class="muted">arXiv preprint · 2026</p>
-    <p class="project-links">Comparing linear-probe readouts with models' self-reports under controlled activation perturbations.</p>
-  </article>
-</section>
-<section class="projects" aria-labelledby="projects-heading"><h2 id="projects-heading">Selected project</h2><article class="project"><h3><a href="https://xufenghe.github.io/aimo3-agentic-inference/">AIMO3 Agentic Inference</a></h3><p>A clean-room Python implementation for tool-augmented mathematical reasoning, with parallel attempts, deadline-aware orchestration, deterministic consensus evaluation, and offline replay tests.</p><p class="project-links"><a href="https://xufenghe.github.io/aimo3-agentic-inference/">Project site</a><span aria-hidden="true">·</span><a href="https://github.com/xufenghe/aimo3-agentic-inference">Source code</a></p></article></section>
-<section class="details" aria-label="Education and contact"><div><h2>Education</h2><p class="degree">M.S. in Computer Science</p><p>Georgia Institute of Technology</p><p class="muted">Spring 2026 – present · In progress</p></div><div><h2>Contact</h2><a class="email" href="mailto:xhe418@gatech.edu">xhe418@gatech.edu</a><p class="external-profile"><a class="email" rel="me" href="https://github.com/xufenghe">GitHub · @xufenghe</a></p><p class="external-profile"><a class="email" rel="me" href="https://openreview.net/profile?id=~Xufeng_He4">OpenReview · Xufeng He</a></p></div></section>
+<main class="cv">
+  <header class="masthead">
+    <p class="kicker">Research CV</p>
+    <h1>Xufeng He</h1>
+    <p class="focus">World models, physics simulation, and robot learning</p>
+    <ul class="contact-list" aria-label="Contact and profiles">
+      <li><a href="mailto:xhe418@gatech.edu">xhe418@gatech.edu</a></li>
+      <li><a href="https://github.com/xufenghe">github.com/xufenghe</a></li>
+    </ul>
+  </header>
+  <section aria-labelledby="experience">
+    <h2 id="experience">Research engineering experience</h2>
+    <div class="dated"><h3>VisionX LLC</h3><span>May 2026 – present</span></div>
+    <p class="role">Research Engineer Intern</p>
+    <ul class="highlights">
+      <li id="isaac-sim"><strong>Dual-arm garment simulation.</strong> Built a dual-UR5e scene in NVIDIA Isaac Sim with articulated arms and deformable cloth. Mesh-level checks detected layer intersections that persisted after increasing the solver’s position iterations.</li>
+      <li id="cloth-pde"><strong>Online material estimation.</strong> Proposed and tested updating a fabric’s stiffness estimate from observed motion while keeping the physics solver fixed. On two wool recordings, a fixed stiffness better predicted the final shape in all four held-out twisting windows than estimates carried over from shaking.</li>
+      <li><strong>Cross-action cloth calibration.</strong> Compared shared and action-specific MuJoCo coefficients on 18 public trajectories across three fabrics. The observed cost of sharing was larger for dynamic than quasi-static motion; the fits did not meet predefined quality checks, leaving the transfer question unresolved.</li>
+    </ul>
+  </section>
+  <section aria-labelledby="research">
+    <h2 id="research">World model research</h2>
+    <article id="task-delta">
+      <h3>Task-Delta: World Models as Verifiers and Their Implications for Recursive Self-Improvement (RSI)</h3>
+      <p class="role">First-author manuscript with Prof. Vijay K. Madisetti, Georgia Tech</p>
+      <p>Built an evaluator to identify two actions in order from an ALFWorld agent’s starting and ending observations. Retrieving a similar transition was more accurate than the learned verifier. Changing the object in a command could change the outcome without changing the verifier’s score.</p>
+    </article>
+  </section>
+  <section aria-labelledby="publications-heading">
+    <h2 id="publications-heading">Selected preprint</h2>
+    <article class="paper">
+      <h3>A Closer Look at Language Model Introspection: Probing Information and Reporting</h3>
+      <p>D. Rubin, V. Timmel, <strong>X. He</strong>, A. Saha, J. Kim, and V. Madisetti. <a href="https://arxiv.org/abs/2611.15267">arXiv:2611.15267</a> (2026).</p>
+    </article>
+  </section>
+  <section aria-labelledby="education">
+    <h2 id="education">Education</h2>
+    <ul class="schools">
+      <li class="dated"><span><strong>Georgia Institute of Technology</strong> · M.S. in Computer Science (in progress)</span><span>2026 – present</span></li>
+      <li class="dated"><span><strong>Cornell University</strong> · Master of Public Administration</span><time datetime="2023">2023</time></li>
+      <li class="dated"><span><strong>Miami University</strong> · B.A. in Mathematics; B.S. in Quantitative Economics</span><time datetime="2021">2021</time></li>
+    </ul>
+  </section>
+  <section aria-labelledby="honors-heading">
+    <h2 id="honors-heading">Honors</h2>
+    <p><strong>Solo Silver Medal</strong>, AI Mathematical Olympiad – Progress Prize 3 (AIMO3).</p>
+  </section>
 </main>
 </body>
 </html>
