@@ -42,6 +42,9 @@ h2::after { content: ""; flex: 1; border-top: 1px solid var(--rule); }
 h3 { margin-bottom: .12rem; font-size: 1.13rem; line-height: 1.4; }
 .dated { display: flex; align-items: baseline; justify-content: space-between; gap: .15rem 1rem; }
 .dated > :last-child { flex: none; color: var(--muted); font-size: .93rem; }
+#aimo3 { break-inside: avoid; }
+#aimo3 .dated { flex-wrap: wrap; }
+#aimo3 .dated strong { color: var(--accent); }
 .role { color: var(--muted); font-style: italic; }
 .role + *, .paper + p { margin-top: .45rem; }
 .highlights { padding-left: 1.25rem; }

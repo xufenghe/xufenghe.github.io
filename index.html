@@ -27,8 +27,9 @@
     <div class="dated"><h3>VisionX LLC</h3><span>May 2026 – present</span></div>
     <p class="role">Research Engineer Intern</p>
     <ul class="highlights">
+      <li><strong>Differentiable simulation.</strong> Implemented a thin-shell cloth solver and checked its material-coefficient gradients with 36 finite-difference tests.</li>
       <li id="isaac-sim"><strong>Dual-arm garment simulation.</strong> Built a dual-UR5e scene in NVIDIA Isaac Sim with articulated arms and deformable cloth. Mesh-level checks detected layer intersections that persisted after increasing the solver’s position iterations.</li>
-      <li id="cloth-pde"><strong>Online material estimation.</strong> Proposed and tested updating a fabric’s stiffness estimate from observed motion while keeping the physics solver fixed. On two wool recordings, a fixed stiffness better predicted the final shape in all four held-out twisting windows than estimates carried over from shaking.</li>
+      <li id="cloth-pde"><strong>Online material estimation.</strong> Designed and tested a method for updating a fabric’s stiffness estimate from observed motion while keeping the physics solver fixed. On two wool recordings, a fixed stiffness better predicted the final shape in all four held-out twisting windows than estimates carried over from shaking.</li>
       <li><strong>Cross-action cloth calibration.</strong> Compared shared and action-specific MuJoCo coefficients on 18 public trajectories across three fabrics. The observed cost of sharing was larger for dynamic than quasi-static motion; the fits did not meet predefined quality checks, leaving the transfer question unresolved.</li>
     </ul>
   </section>
@@ -37,7 +38,7 @@
     <article id="task-delta">
       <h3>Task-Delta: World Models as Verifiers and Their Implications for Recursive Self-Improvement (RSI)</h3>
       <p class="role">First-author manuscript with Prof. Vijay K. Madisetti, Georgia Tech</p>
-      <p>Built an evaluator to identify two actions in order from an ALFWorld agent’s starting and ending observations. Retrieving a similar transition was more accurate than the learned verifier. Changing the object in a command could change the outcome without changing the verifier’s score.</p>
+      <p>Built an evaluator to identify two actions in order from an ALFWorld agent’s starting and ending observations. Retrieving a similar transition was more accurate than the learned verifier. Changing a destination or object could change the outcome without changing the verifier’s score.</p>
       <p>In one replayed state, taking an apple and taking a soap bottle from the same countertop received identical scores, even though the outcomes differed. The verifier encoded the action type (“take”) but not which object the agent picked up.</p>
     </article>
   </section>
@@ -46,15 +47,14 @@
     <article class="paper">
       <h3>A Closer Look at Language Model Introspection: Probing Information and Reporting</h3>
       <p>D. Rubin, V. Timmel, <strong>X. He</strong>, A. Saha, J. Kim, and V. Madisetti. <a href="https://arxiv.org/abs/2611.15267">arXiv:2611.15267</a> (2026).</p>
+      <p><strong>My contribution.</strong> Completed the final 225 conditions of the OLMo 3 study by collecting activations and fitting linear probes across three checkpoints.</p>
+      <p><strong>Follow-up work.</strong> Designed a visible-marker control to test whether a model could locate an explicit cue using the same nine answer choices. Evaluated localization across Pythia, OLMoE and Qwen models.</p>
     </article>
   </section>
-  <section aria-labelledby="software">
-    <h2 id="software">Open-source software</h2>
-    <article id="aimo3">
-      <h3><a href="https://github.com/xufenghe/aimo3-agentic-inference">AIMO3 Agentic Inference</a></h3>
-      <p class="role">Independent post-competition implementation · Python, vLLM</p>
-      <p>Built a math agent that explores solutions in parallel under a shared deadline. Each attempt can call Python to check calculations. The agent stops early when enough attempts agree on an answer.</p>
-    </article>
+  <section aria-labelledby="graphics-skills">
+    <h2 id="graphics-skills">Graphics and technical skills</h2>
+    <p>Scripted parametric gears and fasteners in OpenSCAD. Automated part placement and bounding-box collision checks in Blender.</p>
+    <p><strong>Tools:</strong> Python, C++, PyTorch, MuJoCo, NVIDIA Isaac Sim, LeRobot, vLLM.</p>
   </section>
   <section aria-labelledby="education">
     <h2 id="education">Education</h2>
@@ -66,7 +66,13 @@
   </section>
   <section aria-labelledby="honors-heading">
     <h2 id="honors-heading">Honors</h2>
-    <p><strong>Solo Silver Medal</strong>, AI Mathematical Olympiad – Progress Prize 3 (AIMO3).</p>
+    <article id="aimo3">
+      <div class="dated">
+        <h3>AI Mathematical Olympiad - Progress Prize 3 (AIMO3)</h3>
+        <strong>Solo Silver Medal</strong>
+      </div>
+      <p>Built a math agent to explore multiple solution paths in parallel and verify calculations in Python.</p>
+    </article>
   </section>
 </main>
 </body>
