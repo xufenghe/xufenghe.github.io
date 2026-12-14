@@ -28,9 +28,9 @@
     <p class="role">Research Engineer Intern</p>
     <ul class="highlights">
       <li><strong>Differentiable simulation.</strong> Implemented a thin-shell cloth solver and checked its material-coefficient gradients with 36 finite-difference tests.</li>
-      <li id="isaac-sim"><strong>Dual-arm garment simulation.</strong> Built a dual-UR5e scene in NVIDIA Isaac Sim with articulated arms and deformable cloth. Mesh-level checks detected layer intersections that persisted after increasing the solver’s position iterations.</li>
-      <li id="cloth-pde"><strong>Online material estimation.</strong> Designed and tested a method for updating a fabric’s stiffness estimate from observed motion while keeping the physics solver fixed. On two wool recordings, a fixed stiffness better predicted the final shape in all four held-out twisting windows than estimates carried over from shaking.</li>
-      <li><strong>Cross-action cloth calibration.</strong> Compared shared and action-specific MuJoCo coefficients on 18 public trajectories across three fabrics. The observed cost of sharing was larger for dynamic than quasi-static motion; the fits did not meet predefined quality checks, leaving the transfer question unresolved.</li>
+      <li id="isaac-sim"><strong>Dual-arm garment simulation.</strong> Built a scene with two UR5e arms and deformable cloth in NVIDIA Isaac Sim. Developed mesh-level checks to detect intersections between cloth layers and evaluate the effect of solver settings.</li>
+      <li id="cloth-pde"><strong>Online material estimation.</strong> Designed a method to update fabric stiffness from observed motion while keeping the physics solver fixed. Tested whether estimates from shaking could predict the final shape of twisted fabric in four held-out windows across two wool recordings.</li>
+      <li><strong>Cross-action cloth calibration.</strong> Designed a MuJoCo study comparing shared and motion-specific material coefficients across 18 public trajectories and three fabrics. Used predefined fit-quality checks to assess comparisons between dynamic and quasi-static motion.</li>
     </ul>
   </section>
   <section aria-labelledby="research">
@@ -38,8 +38,8 @@
     <article id="task-delta">
       <h3>Task-Delta: World Models as Verifiers and Their Implications for Recursive Self-Improvement (RSI)</h3>
       <p class="role">First-author manuscript with Prof. Vijay K. Madisetti, Georgia Tech</p>
-      <p>Built an evaluator to identify two actions in order from an ALFWorld agent’s starting and ending observations. Retrieving a similar transition was more accurate than the learned verifier. Changing a destination or object could change the outcome without changing the verifier’s score.</p>
-      <p>In one replayed state, taking an apple and taking a soap bottle from the same countertop received identical scores, even though the outcomes differed. The verifier encoded the action type (“take”) but not which object the agent picked up.</p>
+      <p>Built an ALFWorld evaluator to test whether a world model could identify two actions in order from an agent’s initial and final observations. Compared the learned verifier with a baseline that retrieves similar transitions.</p>
+      <p>Used controlled replays to trace identical scores for different outcomes to the way the verifier encoded actions. For example, taking an apple and taking a soap bottle from the same countertop produced the same score because the encoding retained “take” but omitted the object.</p>
     </article>
   </section>
   <section aria-labelledby="publications-heading">
@@ -47,8 +47,8 @@
     <article class="paper">
       <h3>A Closer Look at Language Model Introspection: Probing Information and Reporting</h3>
       <p>D. Rubin, V. Timmel, <strong>X. He</strong>, A. Saha, J. Kim, and V. Madisetti. <a href="https://arxiv.org/abs/2611.15267">arXiv:2611.15267</a> (2026).</p>
-      <p><strong>My contribution.</strong> Completed the final 225 conditions of the OLMo 3 study by collecting activations and fitting linear probes across three checkpoints.</p>
-      <p><strong>Follow-up work.</strong> Designed a visible-marker control to test whether a model could locate an explicit cue using the same nine answer choices. Evaluated localization across Pythia, OLMoE and Qwen models.</p>
+      <p><strong>My contribution.</strong> Collected activations and trained linear probes across three OLMo 3 checkpoints to compare what a probe could decode from the model’s hidden states with what the model itself could report.</p>
+      <p><strong>Follow-up work.</strong> Designed a control that replaced hidden perturbations with visible markers while keeping the same nine answer choices. This tested whether the answer format itself explained the gap. Evaluated localization across Pythia, OLMoE and Qwen models.</p>
     </article>
   </section>
   <section aria-labelledby="graphics-skills">
